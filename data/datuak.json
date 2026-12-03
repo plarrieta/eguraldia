@@ -3,13 +3,13 @@
     "iturria": "Euskalmet / Euskadi Open Data",
     "estazioa": "Alegia",
     "kodea": "C0E9",
-    "sortua_utc": "2026-12-02T02:15:54Z",
+    "sortua_utc": "2026-12-03T07:13:42Z",
     "lehen_data": "2012-01-01",
-    "azken_data": "2026-12-01",
-    "egun_kopurua": 5412,
+    "azken_data": "2026-12-02",
+    "egun_kopurua": 5382,
     "anomalia_kopurua": 82722,
     "script_bertsioa": "3.2",
-    "api_gehitutako_egunak": 31,
+    "api_gehitutako_egunak": 32,
     "lau_estazioen_txostena": "tmp/lau_estazioen_konparazioa.csv",
     "lau_estazioen_egoera_kopuruak": {
       "EGUN_AKASTUNA": 25,
@@ -8820,285 +8820,6 @@
       "min": 15.4,
       "euria": 6.1,
       "hezetasuna": 92.5
-    },
-    {
-      "data": "2014-10-01",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 22.8,
-      "min": 14.6,
-      "euria": 0.0,
-      "hezetasuna": 85.2
-    },
-    {
-      "data": "2014-10-02",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 24.6,
-      "min": 14.2,
-      "euria": 0.0,
-      "hezetasuna": 83.1
-    },
-    {
-      "data": "2014-10-03",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 25.6,
-      "min": 15.4,
-      "euria": 0.0,
-      "hezetasuna": 84.6
-    },
-    {
-      "data": "2014-10-04",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 23.5,
-      "min": 14.3,
-      "euria": 4.9,
-      "hezetasuna": 85.2
-    },
-    {
-      "data": "2014-10-05",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 19.0,
-      "min": 10.8,
-      "euria": 2.6,
-      "hezetasuna": 88.4
-    },
-    {
-      "data": "2014-10-06",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 26.2,
-      "min": 10.5,
-      "euria": 0.4,
-      "hezetasuna": 82.6
-    },
-    {
-      "data": "2014-10-07",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 26.1,
-      "min": 14.5,
-      "euria": 0.1,
-      "hezetasuna": 85.9
-    },
-    {
-      "data": "2014-10-08",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 27.0,
-      "min": 14.9,
-      "euria": 0.2,
-      "hezetasuna": 78.9
-    },
-    {
-      "data": "2014-10-09",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 18.5,
-      "min": 15.9,
-      "euria": 2.8,
-      "hezetasuna": 91.3
-    },
-    {
-      "data": "2014-10-10",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 24.6,
-      "min": 15.2,
-      "euria": 0.2,
-      "hezetasuna": 88.2
-    },
-    {
-      "data": "2014-10-11",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 23.5,
-      "min": 15.0,
-      "euria": 0.3,
-      "hezetasuna": 88.1
-    },
-    {
-      "data": "2014-10-12",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 24.9,
-      "min": 13.0,
-      "euria": 2.9,
-      "hezetasuna": 77.4
-    },
-    {
-      "data": "2014-10-13",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 22.9,
-      "min": 12.8,
-      "euria": 0.4,
-      "hezetasuna": 88.2
-    },
-    {
-      "data": "2014-10-14",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 24.7,
-      "min": 10.9,
-      "euria": 0.0,
-      "hezetasuna": 83.2
-    },
-    {
-      "data": "2014-10-15",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 23.1,
-      "min": 10.6,
-      "euria": 2.4,
-      "hezetasuna": 83.6
-    },
-    {
-      "data": "2014-10-16",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 28.2,
-      "min": 16.8,
-      "euria": 0.4,
-      "hezetasuna": 80.7
-    },
-    {
-      "data": "2014-10-17",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 28.6,
-      "min": 15.1,
-      "euria": 0.0,
-      "hezetasuna": 75.0
-    },
-    {
-      "data": "2014-10-18",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 29.8,
-      "min": 13.0,
-      "euria": 0.0,
-      "hezetasuna": 78.9
-    },
-    {
-      "data": "2014-10-19",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 30.4,
-      "min": 13.7,
-      "euria": 0.0,
-      "hezetasuna": 80.0
-    },
-    {
-      "data": "2014-10-20",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 28.6,
-      "min": 13.1,
-      "euria": 0.0,
-      "hezetasuna": 84.6
-    },
-    {
-      "data": "2014-10-21",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 25.9,
-      "min": 12.8,
-      "euria": 1.2,
-      "hezetasuna": 86.0
-    },
-    {
-      "data": "2014-10-22",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 18.8,
-      "min": 8.5,
-      "euria": 0.7,
-      "hezetasuna": 82.7
-    },
-    {
-      "data": "2014-10-23",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 22.4,
-      "min": 7.8,
-      "euria": 0.0,
-      "hezetasuna": 80.0
-    },
-    {
-      "data": "2014-10-24",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 25.8,
-      "min": 6.5,
-      "euria": 0.0,
-      "hezetasuna": 82.1
-    },
-    {
-      "data": "2014-10-25",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 25.6,
-      "min": 9.6,
-      "euria": 0.0,
-      "hezetasuna": 85.1
-    },
-    {
-      "data": "2014-10-26",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 25.6,
-      "min": 10.1,
-      "euria": 0.0,
-      "hezetasuna": 86.2
-    },
-    {
-      "data": "2014-10-27",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 25.1,
-      "min": 10.1,
-      "euria": 0.2,
-      "hezetasuna": 85.6
-    },
-    {
-      "data": "2014-10-28",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 25.4,
-      "min": 11.2,
-      "euria": 0.0,
-      "hezetasuna": 85.3
-    },
-    {
-      "data": "2014-10-29",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 25.5,
-      "min": 10.4,
-      "euria": 0.0,
-      "hezetasuna": 87.1
-    },
-    {
-      "data": "2014-10-30",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 26.2,
-      "min": 12.0,
-      "euria": 0.0,
-      "hezetasuna": 86.5
-    },
-    {
-      "data": "2014-10-31",
-      "estazioa": "Alegia",
-      "kodea": "C0E9",
-      "max": 24.0,
-      "min": 11.2,
-      "euria": 0.0,
-      "hezetasuna": 84.1
     },
     {
       "data": "2014-11-01",
@@ -48726,6 +48447,15 @@
       "min": 4.2,
       "euria": null,
       "hezetasuna": 97.6
+    },
+    {
+      "data": "2026-12-02",
+      "estazioa": "Alegia",
+      "kodea": "C0E9",
+      "max": 16.1,
+      "min": 3.8,
+      "euria": null,
+      "hezetasuna": 94.7
     }
   ]
 }
