@@ -3,13 +3,13 @@
     "iturria": "Euskalmet / Euskadi Open Data",
     "estazioa": "Alegia",
     "kodea": "C0E9",
-    "sortua_utc": "2026-12-15T01:33:06Z",
+    "sortua_utc": "2026-12-16T02:21:03Z",
     "lehen_data": "2012-01-01",
-    "azken_data": "2026-12-14",
-    "egun_kopurua": 5425,
+    "azken_data": "2026-12-15",
+    "egun_kopurua": 5426,
     "anomalia_kopurua": 82722,
     "script_bertsioa": "3.2",
-    "api_gehitutako_egunak": 44,
+    "api_gehitutako_egunak": 45,
     "lau_estazioen_txostena": "tmp/lau_estazioen_konparazioa.csv",
     "lau_estazioen_egoera_kopuruak": {
       "EGUN_AKASTUNA": 25,
@@ -48843,6 +48843,15 @@
       "min": 6.1,
       "euria": null,
       "hezetasuna": 99.8
+    },
+    {
+      "data": "2026-12-15",
+      "estazioa": "Alegia",
+      "kodea": "C0E9",
+      "max": 11.4,
+      "min": 2.8,
+      "euria": null,
+      "hezetasuna": 99.6
     }
   ]
 }
